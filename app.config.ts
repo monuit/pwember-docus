@@ -1,3 +1,4 @@
+// https://github.com/nuxt-themes/docus/blob/main/nuxt.schema.ts
 export default defineAppConfig({
   docus: {
     title: 'PW Ember',
@@ -29,22 +30,6 @@ export default defineAppConfig({
       showLinkIcon: true,
       exclude: [],
       fluid: true
-    },
-    footer: {
-      fluid: true,
-      credits: {
-        href: 'https://nuxtjs.org',
-        icon: 'nuxt',
-        text: 'Powered by PW Ember',
-      },
-      textLinks: [
-        { href: '/about', text: 'About', target: '_self' },
-        { href: '/contact', text: 'Contact', target: '_self' },
-      ],
-      iconLinks: [
-        { href: 'https://discord.com', icon: 'bxl:discord-alt', label: 'Discord' },
-        { href: 'https://youtube.com', icon: 'bxl:youtube', label: 'YouTube' },
-      ],
     }
   }
 })
