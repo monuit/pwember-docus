@@ -1,9 +1,7 @@
 // https://github.com/nuxt-themes/docus/blob/main/nuxt.schema.ts
 export default defineAppConfig({
   docus: {
-    title: 'PW Ember',
-    // Removed description
-    // Removed image
+    title: 'Perfect World Ember',
     socials: {
       discord: {
         label: 'Discord',
@@ -26,20 +24,41 @@ export default defineAppConfig({
       fluid: true
     },
     header: {
-      logo: true,
+      logo: false,
+      title: '',
+      icon: {
+        image: 'jam:alien'
+      },
       showLinkIcon: true,
       exclude: [],
       fluid: true
     },
     footer: {
-      // Removed Powered by Docus
-      copyright: {
-        text: '© 2024 Perfect World Ember',
-        href: 'https://pwember.com'  // Add your actual homepage URL here
-      }
-    },
-    icon: {
-      image: 'jam:alien'  // Added jam:alien as the image
+      credits: {
+        icon: {
+          image: 'jam:alien'
+        },
+        text: 'Powered by Perfect World Ember'
+      },
+      textLinks: [
+        {
+          text: '© 2024 Perfect World Ember',
+          href: 'https://pwember.com'
+        }
+      ],
+      iconLinks: [
+        {
+          label: 'Discord',
+          href: 'https://discord.com',
+          icon: 'bxl:discord-alt'
+        },
+        {
+          label: 'YouTube',
+          href: 'https://youtube.com',
+          icon: 'bxl:youtube'
+        }
+      ],
+      fluid: true
     }
   }
 })
