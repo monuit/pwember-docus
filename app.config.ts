@@ -26,18 +26,14 @@ export default defineAppConfig({
     header: {
       logo: false,
       title: '',
-      icon: {
-        image: 'jam:alien'
-      },
+      icon: 'jam:alien',
       showLinkIcon: true,
       exclude: [],
       fluid: true
     },
     footer: {
       credits: {
-        icon: {
-          image: 'jam:alien'
-        },
+        icon: 'jam:alien',
         text: 'Powered by Perfect World Ember'
       },
       textLinks: [
