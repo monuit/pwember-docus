@@ -1,7 +1,7 @@
 // https://github.com/nuxt-themes/docus/blob/main/nuxt.schema.ts
 export default defineAppConfig({
   docus: {
-    title: 'Perfect World Ember',
+    title: 'Perfect World Ember <i class="jam:alien"></i>',
     socials: {
       discord: {
         label: 'Discord',
@@ -25,7 +25,7 @@ export default defineAppConfig({
     },
     header: {
       logo: false,
-      title: '',
+      title: 'Perfect World Ember <i class="jam:alien"></i>',
       icon: 'jam:alien',
       showLinkIcon: true,
       exclude: [],
@@ -40,18 +40,6 @@ export default defineAppConfig({
         {
           text: '© 2024 Perfect World Ember',
           href: 'https://pwember.com'
-        }
-      ],
-      iconLinks: [
-        {
-          label: 'Discord',
-          href: 'https://discord.com',
-          icon: 'bxl:discord-alt'
-        },
-        {
-          label: 'YouTube',
-          href: 'https://youtube.com',
-          icon: 'bxl:youtube'
         }
       ],
       fluid: true
