@@ -2,6 +2,7 @@
 export default defineAppConfig({
   docus: {
     title: 'Perfect World Ember',
+    titleTemplate: 'Perfect World Ember 1.7.2',
     description: 'Your journey starts at Perfect World Ember.',
     image: '/favicon.ico', // Correctly reference the image in the public folder
     socials: {
