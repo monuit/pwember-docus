@@ -2,14 +2,14 @@
 export default defineAppConfig({
   docus: {
     title: 'Perfect World Ember',
-    titleTemplate: 'Perfect World Ember 1.7.2',
+    titleTemplate: 'PW Ember 1.7.2',
     description: 'Your journey starts at Perfect World Ember.',
     image: '/favicon.ico', // Correctly reference the image in the public folder
     socials: {
       discord: {
         label: 'Discord',
         icon: 'bxl:discord-alt',
-        href: 'https://discord.com'
+        href: 'https://discord.gg/YqFDDzhYAJ'
       },
       youtube: {
         label: 'YouTube',
