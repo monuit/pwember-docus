@@ -34,7 +34,8 @@ export default defineAppConfig({
     footer: {
       credits: {
         icon: 'jam:alien',
-        text: 'Powered by Perfect World Ember'
+        text: 'Powered by Perfect World Ember',
+        href: 'https://pwember.com'
       },
       textLinks: [
         {
