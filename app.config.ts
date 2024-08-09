@@ -14,7 +14,7 @@ export default defineAppConfig({
       youtube: {
         label: 'YouTube',
         icon: 'bxl:youtube',
-        href: 'https://youtube.com'
+        href: 'https://www.youtube.com/@pwember'
       }
     },
     aside: {
