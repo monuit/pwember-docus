@@ -3,7 +3,7 @@ export default defineAppConfig({
   docus: {
     title: 'Perfect World Ember',
     titleTemplate: 'PW Ember 1.7.2',
-    description: 'Your journey starts at Perfect World Ember.',
+    description: 'Perfect World private server. Level 105 cap with x3 Rates. Endless customization options and quality of life features. Join our community.',
     image: '/favicon.ico', // Correctly reference the image in the public folder
     socials: {
       discord: {
@@ -14,7 +14,7 @@ export default defineAppConfig({
       youtube: {
         label: 'YouTube',
         icon: 'bxl:youtube',
-        href: 'https://youtube.com'
+        href: 'https://www.youtube.com/@pwember'
       }
     },
     aside: {
