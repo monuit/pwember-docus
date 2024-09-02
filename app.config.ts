@@ -9,7 +9,7 @@ export default defineAppConfig({
       discord: {
         label: 'Discord',
         icon: 'bxl:discord-alt',
-        href: 'https://discord.gg/YqFDDzhYAJ'
+        href: 'https://discord.gg/r68GNnnZKx'
       },
       youtube: {
         label: 'YouTube',
